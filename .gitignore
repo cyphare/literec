@@ -1,0 +1,22 @@
+# Build outputs (shipped via GitHub Releases)
+dist/
+assets/*.ico
+
+# Portable runtime configuration & temporary captures
+*.ini
+*.log
+*.mp4
+*.gif
+*.tmp
+
+# Visual Studio / Rider / VS Code / OS noise
+.vs/
+.idea/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
