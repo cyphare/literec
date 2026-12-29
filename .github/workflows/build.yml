@@ -103,10 +103,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${{ github.ref_name }}"
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" LiteRec.exe LiteRec-android.apk SHA256SUMS.txt --clobber
+          REPO="${{ github.repository }}"
+          if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
+            gh release upload "$TAG" LiteRec.exe LiteRec-android.apk SHA256SUMS.txt -R "$REPO" --clobber
           else
-            gh release create "$TAG" LiteRec.exe LiteRec-android.apk SHA256SUMS.txt \
+            gh release create "$TAG" LiteRec.exe LiteRec-android.apk SHA256SUMS.txt -R "$REPO" \
               --title "LiteRec $TAG — Windows & Android" \
               --generate-notes
           fi
