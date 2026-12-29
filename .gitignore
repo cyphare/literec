@@ -2,6 +2,17 @@
 dist/
 assets/*.ico
 
+# Android build outputs, local SDK pointer & generated release keystores
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+!android/gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.aab
+*.jks
+*.keystore
+
 # Portable runtime configuration & temporary captures
 *.ini
 *.log
@@ -9,7 +20,7 @@ assets/*.ico
 *.gif
 *.tmp
 
-# Visual Studio / Rider / VS Code / OS noise
+# Visual Studio / Android Studio / VS Code / OS noise
 .vs/
 .idea/
 .vscode/

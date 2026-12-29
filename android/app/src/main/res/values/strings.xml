@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteRec</string>
+    <string name="tile_label">LiteRec</string>
+    <string name="notif_channel_name">Screen Recording</string>
+    <string name="notif_channel_desc">Controls for active LiteRec screen recordings</string>
+</resources>
